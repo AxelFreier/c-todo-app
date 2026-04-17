@@ -1,0 +1,15 @@
+{
+  "name": "github-mcp-demo",
+  "version": "1.0.0",
+  "description": "Demoprogramm zur Demonstrierung des GitHub MCP Zugriffs via OpenCode",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node src/demo.js",
+    "test": "node src/test.js"
+  },
+  "keywords": ["github", "mcp", "opencode", "demo"],
+  "author": "OpenCode Demo",
+  "license": "MIT"
+}
